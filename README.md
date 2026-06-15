@@ -1,6 +1,6 @@
 <div align="center">
   <h1 align="center">Olá, sou o Gustavo Saldanha.</h1>
-  <h3 align="center">gosto de persona 4 golden, hollow knight e danganronpa.</h3>
+  <h3 align="center">gosto de persona 4, hollow knight e danganronpa.</h3>
 </div>
 
 <div align="center">
